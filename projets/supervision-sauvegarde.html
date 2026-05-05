@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dossier Technique - Supervision Sauvegardes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="bg-[#020617] text-slate-300 font-light">
+
+    <nav class="fixed top-0 w-full z-50 p-6 bg-slate-950/60 backdrop-blur-lg border-b border-white/5">
+        <a href="../index.html" class="text-cyan-custom hover:text-white transition flex items-center gap-2 uppercase tracking-[0.2em] text-[10px] font-bold">
+            <i class="fa-solid fa-chevron-left"></i> Retour au Portfolio
+        </a>
+    </nav>
+
+    <section class="max-w-6xl mx-auto pt-32 pb-20 px-6">
+        <header class="mb-20">
+            <span class="text-cyan-custom uppercase tracking-[0.4em] text-[10px] font-bold">Expérience Alternance - Abicom</span>
+            <h1 class="text-5xl md:text-7xl font-extralight text-white mt-4 mb-6">Maintien en Condition <span class="font-bold text-cyan-custom">Opérationnelle</span></h1>
+            <p class="text-xl text-slate-400 italic">Supervision des sauvegardes multi-clients et tests de restauration.</p>
+        </header>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
+            <div class="card-bg p-8 border-t-2 border-blue-500/50">
+                <div class="text-blue-500 mb-4 text-xl"><i class="fa-solid fa-database"></i></div>
+                <h3 class="text-white font-bold mb-3 uppercase tracking-wider text-sm">Veeam Backup</h3>
+                <p class="text-xs leading-relaxed text-slate-400">Utilisation quotidienne de Veeam Backup & Replication pour sécuriser les environnements virtualisés des clients.</p>
+            </div>
+
+            <div class="card-bg p-8 border-t-2 border-cyan-500/50">
+                <div class="text-cyan-custom mb-4 text-xl"><i class="fa-solid fa-check-double"></i></div>
+                <h3 class="text-white font-bold mb-3 uppercase tracking-wider text-sm">Tests de Restauration</h3>
+                <p class="text-xs leading-relaxed text-slate-400">Validation de l'intégrité des données via des tests de restauration granulaires et de VM complètes.</p>
+            </div>
+
+            <div class="card-bg p-8 border-t-2 border-red-500/50">
+                <div class="text-red-500 mb-4 text-xl"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                <h3 class="text-white font-bold mb-3 uppercase tracking-wider text-sm">Troubleshooting</h3>
+                <p class="text-xs leading-relaxed text-slate-400">Analyse quotidienne des journaux d'erreurs et remédiation sur les jobs de sauvegarde en échec.</p>
+            </div>
+        </div>
+
+        <div class="space-y-16">
+            <div class="card-bg p-10">
+                <h2 class="text-3xl font-light text-white mb-6">Analyse des Échecs de Sauvegarde</h2>
+                <p class="mb-6 leading-relaxed">
+                    Une sauvegarde n'est jamais acquise. Lors de ma mission de supervision, j'ai identifié plusieurs causes récurrentes d'échec (Fail) :
+                </p>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex gap-3"><i class="fa-solid fa-circle-xmark text-red-500 mt-1"></i> <div><strong>Espace de stockage saturé :</strong> Le dépôt (Repository) est plein suite à une rétention trop longue ou un changement de volume de données client.</div></li>
+                        <li class="flex gap-3"><i class="fa-solid fa-circle-xmark text-red-500 mt-1"></i> <div><strong>VSS Snapshots :</strong> Erreurs liées au service de cliché instantané de volume sur Windows, empêchant Veeam de figer les données.</div></li>
+                        <li class="flex gap-3"><i class="fa-solid fa-circle-xmark text-red-500 mt-1"></i> <div><strong>Problèmes réseau :</strong> Perte de connexion entre le serveur de sauvegarde et le Proxy Veeam sur le site client.</div></li>
+                    </ul>
+                    <div class="bg-slate-900/50 border border-red-500/20 p-6 rounded flex items-center justify-center italic text-xs text-center">
+                        [Image : Capture d'écran console Veeam avec des erreurs en rouge]
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-bg p-10 border-l-4 border-green-500">
+                <h2 class="text-2xl font-light text-white mb-4">La règle d'or : Tests de Restauration</h2>
+                <p class="text-slate-400 leading-relaxed mb-6">
+                    Une sauvegarde qui "passe au vert" ne garantit pas que les données sont utilisables. J'ai mis en place des tests périodiques :
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="p-4 bg-slate-950/50 rounded border border-white/5 text-center">
+                        <i class="fa-solid fa-file-invoice mb-2 text-cyan-custom"></i>
+                        <p class="text-[10px] uppercase font-bold">Restaurat. de fichiers</p>
+                    </div>
+                    <div class="p-4 bg-slate-950/50 rounded border border-white/5 text-center">
+                        <i class="fa-solid fa-envelope mb-2 text-cyan-custom"></i>
+                        <p class="text-[10px] uppercase font-bold">Objets Exchange/SQL</p>
+                    </div>
+                    <div class="p-4 bg-slate-950/50 rounded border border-white/5 text-center">
+                        <i class="fa-solid fa-laptop-medical mb-2 text-cyan-custom"></i>
+                        <p class="text-[10px] uppercase font-bold">Instant VM Recovery</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-20 card-bg border-t-2 border-blue-500">
+    <h3 class="text-white font-bold mb-8 uppercase tracking-widest text-sm">Référentiel de Compétences & Justificatifs</h3>
+    
+    <div class="space-y-6">
+        <div class="border-b border-white/5 pb-4">
+            <h4 class="text-blue-500 font-bold text-sm mb-2">Répondre aux incidents et aux demandes d'assistance</h4>
+            <p class="text-slate-400 text-xs mb-2">Diagnostic et résolution des erreurs de sauvegarde (VSS, Stockage, Réseau).</p>
+            
+        </div>
+
+        <div class="border-b border-white/5 pb-4">
+            <h4 class="text-blue-500 font-bold text-sm mb-2">Gérer le patrimoine informatique</h4>
+            <p class="text-slate-400 text-xs mb-2">Maintien en condition opérationnelle (MCO) de la protection des données clients.</p>
+           
+        </div>
+
+        <div>
+            <h4 class="text-blue-500 font-bold text-sm mb-2">Organiser son développement professionnel</h4>
+            <p class="text-slate-400 text-xs mb-2">Montée en compétence sur les outils Veeam et les stratégies de restauration.</p>
+           
+    </div>
+</div>
+    </section>
+
+    <footer class="py-20 text-center text-slate-700 text-[9px] uppercase tracking-[0.4em]">
+        &copy; 2026 Florian QUESNEL — Rapport de Supervision Abicom
+    </footer>
+
+</body>
+</html>

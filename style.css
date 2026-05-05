@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;800&display=swap');
+
+:root {
+    --bg-dark: #020617;
+    --card-alpha: rgba(15, 23, 42, 0.7);
+    --accent-cyan: #00f2ff;
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: rgba(255, 255, 255, 0.08);
+}
+
+* { box-sizing: border-box; }
+
+body { 
+    background-color: var(--bg-dark); 
+    color: var(--text-main); 
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    line-height: 1.6;
+}
+
+#galaxy-canvas { position: fixed; top: 0; left: 0; z-index: -1; }
+
+/* --- HERO SECTION REVISITÉE --- */
+.hero-content {
+    max-width: 1000px;
+    text-align: left; /* Alignement à gauche pour plus de modernité */
+    align-items: flex-start !important;
+}
+
+.hero-title {
+    font-size: clamp(3.5rem, 12vw, 8rem);
+    font-weight: 800;
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    margin: 1.5rem 0;
+    background: linear-gradient(to bottom, #fff 40%, var(--accent-cyan));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+    max-width: 600px; /* On limite la largeur pour la lisibilité */
+    font-size: 1.25rem;
+    color: var(--text-muted);
+    margin-bottom: 2.5rem;
+}
+
+/* --- TITRES DE SECTIONS --- */
+h2 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5em;
+    color: var(--accent-cyan);
+    margin-bottom: 4rem;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+h2::after {
+    content: "";
+    height: 1px;
+    flex-grow: 1;
+    background: linear-gradient(to right, var(--accent-cyan), transparent);
+}
+
+/* --- CARTES & GRILLES --- */
+.card-bg {
+    background: var(--card-alpha);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 3rem;
+    backdrop-filter: blur(12px);
+    transition: all 0.4s ease;
+}
+
+.card-bg:hover {
+    border-color: var(--accent-cyan);
+    transform: translateY(-10px);
+    background: rgba(15, 23, 42, 0.9);
+}
+
+/* Réglage des textes dans les cartes */
+.card-bg h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+.card-bg p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* --- BOUTONS --- */
+.btn-primary {
+    background: #fff;
+    color: var(--bg-dark);
+    padding: 18px 40px;
+    border-radius: 100px;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: var(--accent-cyan);
+    box-shadow: 0 0 30px rgba(0, 242, 255, 0.4);
+}
+
+.btn-cv {
+    border-bottom: 2px solid var(--accent-cyan);
+    color: #fff;
+    font-weight: 700;
+    padding-bottom: 5px;
+    transition: 0.3s;
+}
+
+.btn-cv:hover {
+    color: var(--accent-cyan);
+}
+
+/* --- BADGES --- */
+.badge-tech {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--border);
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--accent-cyan);
+}
+
+/* --- LAYOUT --- */
+section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 120px 40px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+@media (max-width: 768px) {
+    .hero-content { text-align: center; align-items: center !important; }
+    section { padding: 80px 20px; }
+}
