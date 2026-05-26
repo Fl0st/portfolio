@@ -76,12 +76,30 @@
             </div>
         </div>
 
-       
-
-            <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="grid md:grid-cols-1 gap-12 items-center">
+            <div class="bg-slate-900/50 border border-white/5 p-6 rounded flex items-center justify-center italic text-xs text-center">
                 
-                    [Image : Schéma de l infra]
-    
+                <img src="../images/gsb.png" 
+                     alt="Schéma de l'infrastructure réseau GSB" 
+                     class="w-full h-auto rounded object-cover cursor-zoom-in hover:opacity-80 transition duration-300"
+                     onclick="document.getElementById('imageModal').showModal()">
+
+                <dialog id="imageModal" class="backdrop:bg-black/95 bg-transparent p-0 rounded-lg max-w-7xl w-11/12 focus:outline-none overflow-hidden">
+                    <div class="relative flex items-center justify-center min-h-[50vh]">
+                        <button onclick="document.getElementById('imageModal').close()" 
+                                class="fixed top-6 right-6 bg-slate-950/80 hover:bg-red-600 hover:text-white text-slate-400 w-12 h-12 rounded-full flex items-center justify-center border border-white/10 transition duration-200 z-50 shadow-2xl">
+                            <i class="fa-solid fa-xmark text-xl"></i>
+                        </button>
+                        
+                        <img src="../images/gsb.png" 
+                             alt="Schéma de l'infrastructure réseau GSB - Plein Écran" 
+                             class="w-full h-auto max-h-[95vh] object-contain mx-auto cursor-zoom-out"
+                             onclick="document.getElementById('imageModal').close()">
+                    </div>
+                </dialog>
+
+            </div>
+        </div>
 
         <div class="mt-32 pt-16 border-t border-white/5">
             <h3 class="text-center text-[10px] uppercase tracking-[0.5em] text-slate-500 mb-10 font-bold">Technologies Utilisées</h3>
@@ -95,35 +113,32 @@
                 <span class="badge-tech">DHCP/DNS/GPO</span>
             </div>
         </div>
+
         <div class="mt-20 card-bg border-t-2 border-cyan-500">
-    <h3 class="text-white font-bold mb-8 uppercase tracking-widest text-sm">Référentiel de Compétences & Justificatifs</h3>
-    
-    <div class="space-y-6">
-        <div class="border-b border-white/5 pb-4">
-            <h4 class="text-cyan-custom font-bold text-sm mb-2">Gérer le patrimoine informatique</h4>
-            <p class="text-slate-400 text-xs mb-2">Mise en place et inventaire des serveurs de l'infrastructure.</p>
+            <h3 class="text-white font-bold mb-8 uppercase tracking-widest text-sm">Référentiel de Compétences & Justificatifs</h3>
             
-        </div>
+            <div class="space-y-6">
+                <div class="border-b border-white/5 pb-4">
+                    <h4 class="text-cyan-custom font-bold text-sm mb-2">Gérer le patrimoine informatique</h4>
+                    <p class="text-slate-400 text-xs mb-2">Mise en place et inventaire des serveurs de l'infrastructure.</p>
+                </div>
 
-        <div class="border-b border-white/5 pb-4">
-            <h4 class="text-cyan-custom font-bold text-sm mb-2">Travailler en mode projet</h4>
-            <p class="text-slate-400 text-xs mb-2">Réponse à un cahier des charges avec une architecture segmentée.</p>
-           
-        </div>
+                <div class="border-b border-white/5 pb-4">
+                    <h4 class="text-cyan-custom font-bold text-sm mb-2">Travailler en mode projet</h4>
+                    <p class="text-slate-400 text-xs mb-2">Réponse à un cahier des charges avec une architecture segmentée.</p>
+                </div>
 
-        <div class="border-b border-white/5 pb-4">
-            <h4 class="text-cyan-custom font-bold text-sm mb-2">Mettre à disposition des utilisateurs un service informatique</h4>
-            <p class="text-slate-400 text-xs mb-2">Configuration des rôles AD, DHCP et du filtrage Proxy via GPO.</p>
-           
-        </div>
+                <div class="border-b border-white/5 pb-4">
+                    <h4 class="text-cyan-custom font-bold text-sm mb-2">Mettre à disposition des utilisateurs un service informatique</h4>
+                    <p class="text-slate-400 text-xs mb-2">Configuration des rôles AD, DHCP et du filtrage Proxy via GPO.</p>
+                </div>
 
-        <div>
-            <h4 class="text-cyan-custom font-bold text-sm mb-2">Développer la présence en ligne de l'organisation</h4>
-            <p class="text-slate-400 text-xs mb-2">Hébergement et configuration de serveurs Web en DMZ.</p>
-           
+                <div>
+                    <h4 class="text-cyan-custom font-bold text-sm mb-2">Développer la présence en ligne de l'organisation</h4>
+                    <p class="text-slate-400 text-xs mb-2">Hébergement et configuration de serveurs Web en DMZ.</p>
+                </div>
+            </div>
         </div>
-    </div>
-</div>
     </section>
 
     <footer class="py-20 text-center text-slate-700 text-[9px] uppercase tracking-[0.4em] font-medium">

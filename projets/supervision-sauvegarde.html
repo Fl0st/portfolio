@@ -56,11 +56,30 @@
                         <li class="flex gap-3"><i class="fa-solid fa-circle-xmark text-red-500 mt-1"></i> <div><strong>Problèmes réseau :</strong> Perte de connexion entre le serveur de sauvegarde et le Proxy Veeam sur le site client.</div></li>
                     </ul>
                     <div class="bg-slate-900/50 border border-red-500/20 p-6 rounded flex items-center justify-center italic text-xs text-center">
-                        [Image : Capture d'écran console Veeam avec des erreurs en rouge]
+                        
+                        <img src="../images/vspc.png" 
+                             alt="Capture d'écran Veeam Service Provider Console" 
+                             class="w-full h-auto rounded object-cover cursor-zoom-in hover:opacity-80 transition duration-300"
+                             onclick="document.getElementById('imageModal').showModal()">
+
+                        <dialog id="imageModal" class="backdrop:bg-black/95 bg-transparent p-0 rounded-lg max-w-7xl w-11/12 focus:outline-none overflow-hidden">
+                            <div class="relative flex items-center justify-center min-h-[50vh]">
+                                <button onclick="document.getElementById('imageModal').close()" 
+                                        class="fixed top-6 right-6 bg-slate-950/80 hover:bg-red-600 hover:text-white text-slate-400 w-12 h-12 rounded-full flex items-center justify-center border border-white/10 transition duration-200 z-50 shadow-2xl">
+                                    <i class="fa-solid fa-xmark text-xl"></i>
+                                </button>
+                                
+                                <img src="../images/vspc.png" 
+                                     alt="Capture d'écran Veeam Service Provider Console - Plein Écran" 
+                                     class="w-full h-auto max-h-[95vh] object-contain mx-auto cursor-zoom-out"
+                                     onclick="document.getElementById('imageModal').close()">
+                            </div>
+                        </dialog>
+
                     </div>
                 </div>
             </div>
-
+                
             <div class="card-bg p-10 border-l-4 border-green-500">
                 <h2 class="text-2xl font-light text-white mb-4">La règle d'or : Tests de Restauration</h2>
                 <p class="text-slate-400 leading-relaxed mb-6">
@@ -84,27 +103,25 @@
         </div>
 
         <div class="mt-20 card-bg border-t-2 border-blue-500">
-    <h3 class="text-white font-bold mb-8 uppercase tracking-widest text-sm">Référentiel de Compétences & Justificatifs</h3>
-    
-    <div class="space-y-6">
-        <div class="border-b border-white/5 pb-4">
-            <h4 class="text-blue-500 font-bold text-sm mb-2">Répondre aux incidents et aux demandes d'assistance</h4>
-            <p class="text-slate-400 text-xs mb-2">Diagnostic et résolution des erreurs de sauvegarde (VSS, Stockage, Réseau).</p>
+            <h3 class="text-white font-bold mb-8 uppercase tracking-widest text-sm">Référentiel de Compétences & Justificatifs</h3>
             
-        </div>
+            <div class="space-y-6">
+                <div class="border-b border-white/5 pb-4">
+                    <h4 class="text-blue-500 font-bold text-sm mb-2">Répondre aux incidents et aux demandes d'assistance</h4>
+                    <p class="text-slate-400 text-xs mb-2">Diagnostic et résolution des erreurs de sauvegarde (VSS, Stockage, Réseau).</p>
+                </div>
 
-        <div class="border-b border-white/5 pb-4">
-            <h4 class="text-blue-500 font-bold text-sm mb-2">Gérer le patrimoine informatique</h4>
-            <p class="text-slate-400 text-xs mb-2">Maintien en condition opérationnelle (MCO) de la protection des données clients.</p>
-           
-        </div>
+                <div class="border-b border-white/5 pb-4">
+                    <h4 class="text-blue-500 font-bold text-sm mb-2">Gérer le patrimoine informatique</h4>
+                    <p class="text-slate-400 text-xs mb-2">Maintien en condition opérationnelle (MCO) de la protection des données clients.</p>
+                </div>
 
-        <div>
-            <h4 class="text-blue-500 font-bold text-sm mb-2">Organiser son développement professionnel</h4>
-            <p class="text-slate-400 text-xs mb-2">Montée en compétence sur les outils Veeam et les stratégies de restauration.</p>
-           
-    </div>
-</div>
+                <div>
+                    <h4 class="text-blue-500 font-bold text-sm mb-2">Organiser son développement professionnel</h4>
+                    <p class="text-slate-400 text-xs mb-2">Montée en compétence sur les outils Veeam et les stratégies de restauration.</p>
+                </div>
+            </div>
+        </div>
     </section>
 
     <footer class="py-20 text-center text-slate-700 text-[9px] uppercase tracking-[0.4em]">
